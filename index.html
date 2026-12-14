@@ -3,20 +3,47 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Secret Calculator — Legal</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Legal &amp; Support — CalcX - Secret Photo Vault</title>
+  <style>
+    body { margin: 0; font: 1rem/1.6 -apple-system, BlinkMacSystemFont, sans-serif; color: #182233; background: #fff; }
+    main { max-width: 42rem; margin: auto; padding: 2rem 1.25rem 3rem; overflow-wrap: anywhere; }
+    h1 { margin: 0; font-size: 2rem; line-height: 1.25; }
+    p { margin: 0.65em 0; }
+    .meta { color: #485976; font-size: 0.94rem; }
+    .cards { display: grid; gap: 0.85rem; margin: 1.75rem 0; }
+    .card { display: block; padding: 1rem 1.15rem; border: 1px solid #d7dfec; border-radius: 14px; text-decoration: none; color: inherit; }
+    .card:hover { border-color: #2f80ff; }
+    .card strong { display: block; font-size: 1.05rem; color: #2f80ff; }
+    .card span { display: block; font-size: 0.92rem; color: #485976; margin-top: 0.2rem; }
+    a { color: #2f80ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #f2f4f8; background: #101114; }
+      .meta, .card span { color: #b2bed1; }
+      .card { border-color: #262c38; background: #151921; }
+    }
+  </style>
 </head>
 <body>
-  <main class="wrap">
-    <h1>Secret Calculator</h1>
-    <p class="lead">Legal documents for the Secret Calculator iOS app.</p>
-    <ul class="links">
-      <li><a href="privacy.html">Privacy Policy</a></li>
-      <li><a href="terms.html">Terms of Use</a></li>
-    </ul>
-    <p class="meta">Publisher: Nazar Kvetsen<br />
-      Support: <a href="mailto:calcxsupport@gmail.com">calcxsupport@gmail.com</a>
-    </p>
-  </main>
+<main>
+  <h1>CalcX - Secret Photo Vault</h1>
+  <p class="meta">Legal documents and support · Published by Nazar Kvetsen</p>
+
+  <div class="cards">
+    <a class="card" href="privacy.html">
+      <strong>Privacy Policy</strong>
+      <span>How CalcX handles local vault files, permissions, backups, and StoreKit subscriptions.</span>
+    </a>
+    <a class="card" href="terms.html">
+      <strong>Terms of Use</strong>
+      <span>License, CalcX Premium auto-renewable subscription terms, and user responsibilities.</span>
+    </a>
+  </div>
+
+  <p>Need help or have a privacy question? Contact
+    <strong><a href="mailto:calcxsupport@gmail.com">calcxsupport@gmail.com</a></strong>.
+  </p>
+</main>
 </body>
 </html>
